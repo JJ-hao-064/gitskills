@@ -1,0 +1,118 @@
+:root {
+  --ink: #111827;
+  --line: #174a84;
+  --subtle: #4b5563;
+  --paper: #ffffff;
+  --bg: #f3f4f6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "SimSun", "Songti SC", "Microsoft YaHei", serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.55;
+}
+
+.resume-page {
+  max-width: 980px;
+  margin: 24px auto;
+  padding: 28px 30px;
+  background: var(--paper);
+  box-shadow: 0 8px 32px rgba(15, 23, 42, 0.08);
+}
+
+.resume-header {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.resume-header h1 {
+  margin: 0 0 8px;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.resume-header p {
+  margin: 4px 0;
+  font-size: 1.04rem;
+}
+
+.resume-section {
+  margin-top: 14px;
+}
+
+.resume-section h2 {
+  margin: 0 0 8px;
+  padding-bottom: 4px;
+  color: var(--line);
+  border-bottom: 2px solid var(--line);
+  font-size: 1.2rem;
+}
+
+article {
+  margin-bottom: 8px;
+}
+
+.title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.title-row h3 {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 700;
+}
+
+.title-row span {
+  white-space: nowrap;
+  color: var(--ink);
+}
+
+.sub-title {
+  margin: 3px 0 0;
+  color: var(--subtle);
+}
+
+ul {
+  margin: 4px 0 8px;
+  padding-left: 20px;
+}
+
+li {
+  margin: 2px 0;
+}
+
+.awards-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+@media (max-width: 760px) {
+  body {
+    font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+  }
+
+  .resume-page {
+    margin: 0;
+    padding: 18px 14px;
+    box-shadow: none;
+  }
+
+  .title-row {
+    flex-wrap: wrap;
+  }
+
+  .awards-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
